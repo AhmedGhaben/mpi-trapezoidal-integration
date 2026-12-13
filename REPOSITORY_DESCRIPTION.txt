@@ -1,0 +1,1 @@
+Distributed-memory numerical integration in C with MPI, balanced work partitioning, result aggregation and scalability benchmarks.
